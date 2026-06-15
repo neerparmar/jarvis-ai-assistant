@@ -13,7 +13,7 @@ import os
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init() 
-newsapi = "9fe46b5a68cc4a9cacb6899527bbb2db"
+newsapi = "you key"
 def speak_old(text):
     engine.say(text)
     engine.runAndWait()
@@ -39,7 +39,7 @@ def speak(text):
     os.remove("temp.mp3") 
 
 def aiProcess(command):
-    client = OpenAI(api_key="sk-proj-xxxxxxxxxxxxxxxx",
+    client = OpenAI(api_key="your key",
     )
 
     completion = client.chat.completions.create(
